@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(243, 224, 240)
+}
+
+header{
+    background-color: rgb(255, 255, 255);  
+    box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.15);
+    z-index:10;
+    border: 1px solid;
+    border-color: #d6567e;
+    
+}
+header nav {
+    display: inline-flex;
+    gap: 80px;
+    z-index: 1;
+    position: relative;
+    bottom: 30px;
+    left: 250px;
+    font-size: large;
+
+}
+
+.logo{
+     max-width: 100%;
+   width: 240px; 
+  height: auto;
+  
+  
+}
+.photo{
+     max-width: 100%;
+  height: auto;
+  position:static;
+
+  
+}
+
+.section1{
+    text-align: center;
+}
+.picture1,.picture2,.picture3{
+    max-width: 340px;
+    height: auto;
+    
+
+}
+.section2 article {
+    align-items: center;
+    background-color: #ffffff;
+    padding: 20px;
+    position: relative;
+    right: 60px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px;
+
+}
+.section2 article div {
+    width: 350px;
+    
+ 
+}
+section{
+    margin-bottom: 120px;
+}
+.section2{
+    display: flex;
+    margin-left: 20px;
+    text-align: center;
+    position: relative;
+    left: 50px;
+    font-size: 20px;
+    gap: 30px;
+
+}
+
+.section3  {
+    position: relative;
+    bottom: 40px;
+    
+    text-align: center;
+
+
+}
+.section4{
+    display: flex;
+    position: relative;
+    top: 100px;
+    left: 140px;
+    gap: 25px;
+    font-size: 20px;
+    
+
+    
+}
+.section4 article{
+    padding: 70px 75px;
+    position: relative;
+    right: 140px;
+    background-color: #652852;
+    
+    box-shadow: 2px 2px 2px  ;
+
+    
+}
+
+.bouton1,.bouton2,.bouton3{
+    transform: scale(1.4);
+    padding: 10px;
+    position: relative;
+    top: 20px;
+    margin: 20px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(132, 94, 47);
+    border-color: rgb(255, 255, 255);
+    border: 1px solid;
+   
+    
+
+}
+.picture4,.picture5,.picture6{
+    width: 350px;
+    height: auto;
+    position: relative;
+    top: 60px;
+    box-shadow: 2px 2px 3px;
+    
+    
+    
+}
+.threepicture{
+    display: flex;
+    position: relative;
+    left: 80px;
+    gap: 30px;
+}
+.inspiration{
+    text-align: center;
+}
+footer{
+    background-color: #ffffff;
+    text-align: center;
+    position: relative;
+    top: 100px;
+    border: 1px solid;
+    border-color: #d6567e;
+}
+.section5{
+    text-align: center;
+}
+
+.section6{
+    display: flex;
+    font-size: large;
+}
+
+.article2{
+    width: 480px;
+    height: auto;
+    position: relative;
+    left: 100px;
+    background-color: #652852;
+     width:500px;
+     padding: 20px;
+     color: #ffffff;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     
+     
+     box-shadow: 2px 2px  #652852;
+}
+
+.article1{
+    text-align: center;
+    font-size: large;
+}
+
+.article3{
+    position: relative;
+    left:200px;
+
+}
+.article4{
+    font-size: large;
+    text-align: center;
+
+}
+.article6{
+    font-size: large;
+}
+.article5{
+    font-size: large;
+}
+.article1,.article4,.article5,.article6{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color:#652852;
+    color: #ffffff;
+    padding: 5px;
+
+}
+
+.inputA,.inputB,.inputNB,.inputC,.inputD,.inputE{
+    padding: 20px;  
+    width: 480px;
+    font-size: 15px;
+    border-radius: 10px;
+
+}
+    .button4{
+        padding: 17px;
+        width: 480px;
+        position: relative;
+        border-radius: 10px;
+        background-color: rgb(83, 85, 186);
+        color: #ffffff;
+        font-size: 15px;
+    }
+.inputE{
+    padding: 40px;
+
+}
+.collection_eclosion,.collection_signature,.collection_harmonie{
+    color: #ffffff;
+    
+
+}
+h2{
+    font-size: 40px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+a{
+    text-decoration:none;
+}
+header nav a{
+    background-color: #d6567e;
+    padding: 10px;
+    color: #ffffff;
+    border-radius: 10px;
+}
